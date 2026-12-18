@@ -1,0 +1,16 @@
+# Accounts to archive. Only archive content you own or have permission to archive.
+output: archive
+cookies_from_browser: null        # e.g. chrome / firefox  (required for Instagram)
+
+accounts:
+  - url: https://www.tiktok.com/@your_account
+    date_after: null              # YYYYMMDD to only fetch newer posts
+    max_posts: null
+  - url: https://www.instagram.com/your_account/
+    images: true                  # also fetch photo/carousel posts via gallery-dl
+    cookies_from_browser: chrome
+
+whisper:
+  model: small                    # tiny / base / small / medium / large-v3
+  device: auto                    # auto / cpu / cuda
+  language: null                  # null = auto-detect per video, or "es", "en", ...
